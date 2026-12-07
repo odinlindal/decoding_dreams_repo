@@ -16,6 +16,3 @@ Use Python 3.10 or later. Install the packages in requirements.txt, then run `py
 
 ## Interpreting the comparisons
 The historical LDA analysis and the fresh role-mapping baseline are distinct fits. Compare original and mapped inputs within the paired experiment. BERTopic includes unassigned reports in the age denominator. ZSC permits multiple flags per report. Labels and row IDs refer to the local project workbook order.
-
-## Source notebook consolidation
-Milestone4 and Milestone4_LDA_perhaps supplied the project clustering and historical LDA code. LDA and NMF supplied the paired experiments. BERTopic_IzzysDreams supplied BERTopic and zero-shot classification. Generic LSA, BERTopic and kMeans course examples, unused dimensionality-reduction demos, redundant imports and installation logs were omitted.
