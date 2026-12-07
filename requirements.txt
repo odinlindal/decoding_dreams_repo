@@ -1,0 +1,17 @@
+jupyter
+numpy
+pandas
+openpyxl
+scikit-learn
+scipy
+matplotlib
+nltk
+gensim
+threadpoolctl
+torch
+transformers
+sentence-transformers
+bertopic
+hdbscan
+umap-learn
+tqdm

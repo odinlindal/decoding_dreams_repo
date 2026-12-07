@@ -1,0 +1,24 @@
+K-Means (k=13) Overall Cosine Silhouette: +0.0091
+Inertia: 4061.3
+
+Cluster 0 | n= 204 ( 4.8%) | Mean Sil=+0.0370 | <0= 1.0% | Top: calvin, samantha, dmitri, school, evelyn, silas, seamus, class
+Cluster 1 | n= 315 ( 7.3%) | Mean Sil=+0.0160 | <0=10.5% | Top: dad, ezra, mom, home, wanted, called, nanas, stuff
+Cluster 2 | n=  83 ( 1.9%) | Mean Sil=+0.0768 | <0= 0.0% | Top: zombies, zombie, door, ran, guy, girl, room, started
+Cluster 3 | n= 147 ( 3.4%) | Mean Sil=+0.0228 | <0= 6.1% | Top: benjamin, frederick, tristan, fletcher, college, technical, cecelia, saying
+Cluster 4 | n= 428 (10.0%) | Mean Sil=+0.0113 | <0=11.7% | Top: guy, girl, guys, called, ran, bad, started, two
+Cluster 5 | n= 831 (19.4%) | Mean Sil=-0.0145 | <0=99.8% | Top: mom, shop, water, big, kept, girl, started, found
+Cluster 6 | n= 320 ( 7.5%) | Mean Sil=+0.0052 | <0=32.2% | Top: ezra, mom, moms, home, shop, house, darren, guy
+Cluster 7 | n= 246 ( 5.7%) | Mean Sil=+0.0388 | <0= 0.8% | Top: eugene, darius, school, calvin, jeremiah, evelyn, class, talking
+Cluster 8 | n= 371 ( 8.7%) | Mean Sil=+0.0009 | <0=52.6% | Top: watching, movie, girl, show, ezra, sam, guy, episode
+Cluster 9 | n= 253 ( 5.9%) | Mean Sil=+0.0113 | <0=24.1% | Top: school, tiana, mom, ezra, dmitri, evelyn, teacher, photos
+Cluster 10 | n= 316 ( 7.4%) | Mean Sil=+0.0244 | <0= 0.9% | Top: car, mom, driving, guy, drove, ezra, road, shop
+Cluster 11 | n= 279 ( 6.5%) | Mean Sil=-0.0007 | <0=54.1% | Top: place, playing, game, mom, ezra, water, warcraft, evil
+Cluster 12 | n= 494 (11.5%) | Mean Sil=+0.0043 | <0=30.6% | Top: room, house, door, mom, bed, ran, left, outside
+
+--- Normalized Age Bracket (%) Across k=8 Clusters ---
+kmeans_k8       0     1     2      3      4      5     6     7      8      9     10     11     12
+age_bracket                                                                                      
+12-15        11.03  6.42  1.40   0.10   6.82  24.97  8.02  1.50   5.22  13.84  4.51  11.94   4.21
+16-19         3.44  8.47  1.78   0.04  11.39  15.95  8.51  8.36  10.91   4.18  8.36   5.33  13.28
+20-22         0.38  7.22  3.04  15.97  12.17  25.10  2.28  1.52   6.84   0.00  9.13   3.04  13.31
+23-25         0.00  0.93  4.01  31.79   6.17  26.23  1.23  0.31   1.85   0.62  6.48   2.47  17.90

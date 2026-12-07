@@ -1,0 +1,7 @@
+*.xlsx
+*.sqlite
+results/
+zsc_full_corpus/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
